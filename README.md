@@ -1,6 +1,6 @@
 # ZeroEC
 
-Official implementation of **ZeroEC: A Zero-Reference Framework for Robust Exposure Correction via Hallucination Consistency Learning**.
+Official implementation of **ZeroEC: A Zero-Reference Framework for Robust Exposure Correction via Consistency Learning**.
 
 Paper link will be added when available.
 
